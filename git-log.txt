@@ -1,0 +1,578 @@
+* 430d8c9a | 2026-12-29 | Add elementary two-layer T^{-3/2} proof note and commit revised d=1 overview and interval verifier fix (HEAD -> main, origin/main, origin/HEAD)
+* 5252089d | 2026-12-29 | Lean certificates: remove the unfinished 1.36702 pieces
+* c210bc80 | 2026-12-29 | Lean certificates: fix all build warnings
+* 0d15b96d | 2026-12-29 | Lean certificates: complete proof of the lower bound 1.497387
+*   d2c907d7 | 2026-12-29 | Merge branch 'main' of github.com:parrilo/QuickSilver
+|\  
+| * 4d234798 | 2026-12-29 | Add minimal examples for Silver stepsize improvements and chat index
+* | 0294b82f | 2026-12-29 | Lean certificates: complete proof of exponent 1.36938
+|/  
+* c2eb8e9a | 2026-12-29 | Move Dec29 lower bound into Jason/lower_bound
+* ae9f5147 | 2026-12-29 | Organize upper bounds and add 1.36938 certificate and Lean formalization materials
+* 23d42c45 | 2026-12-29 | Add 1.497387 lower bound and Lean formalization materials
+* 38a5568a | 2026-12-29 | LeanCertificates: silence Lake's module-system warning
+* 8fc93810 | 2026-12-29 | Lean certificates: complete proof of exponent 1.3638061, partial for 1.36702
+| * 52726fbf | 2026-12-28 | Remove the duplicate Markdown report and point readers to the PDF and proof notes (origin/codex/join-reductions-20261228)
+| * f5cd0e8c | 2026-12-28 | Include exact checks and the inputs used to verify the reported bounds
+| * cc6c66e1 | 2026-12-28 | Link the full write-up and its cited mathematical proofs
+| * 1276eaee | 2026-12-28 | Add the December 28 randomized joins report and LaTeX source
+|/  
+* 2e5cab4a | 2026-12-28 | Summarize binary attenuation and integer walk construction for 1.36835
+* ec95f19f | 2026-12-21 | Three-halves short note: one-step construction of Y, root-angle remark
+*   bab00ef3 | 2026-12-21 | Merge remote-tracking branch 'origin/main'
+|\  
+| * 5c8432b8 | 2026-12-21 | Simplify T^{-3/2} lower bound note: Neumann-series invariance, density evolution, and obstructions
+* | 38e00a88 | 2026-12-21 | Three-halves: streamlined 6-page proof via the value function
+|/  
+* 127bbf44 | 2026-12-21 | spiral demo
+* 721c3906 | 2026-12-21 | Three-halves: full turning lemma via a truncated logarithmic spiral
+* 2c8213f7 | 2026-12-21 | Add log-spiral turning cone notes and Mathematica plotting script
+* 781586c1 | 2026-12-21 | Three-halves note: relative-entropy formulation and conceptual remarks
+* 8ca5fab8 | 2026-12-21 | Add self-contained note on the T^{-3/2} lower bound for randomized GD (origin/claude/three-halves-note)
+* 4f0c7459 | 2026-12-21 | Add self-contained LaTeX/PDF note for the T^{-3/2} lower bound
+| * d6accf80 | 2026-12-17 | Rule out hybrid and average-work rate gaps under local GD proofs (origin/codex/rate-equalities-and-work-20261217)
+| * b12aa78a | 2026-12-16 | Prove the infinite hybrid reduction to deficit-only GD certificates (origin/codex/infinite-hybrid-20261216)
+|/  
+*   ffda6e63 | 2026-12-15 | Merge pull request #8 from parrilo/codex/expected-work-20261214
+|\  
+| * 6924923b | 2026-12-15 | Verify randomized GD expected-work exponent 1.367020391089
+| * 01d79064 | 2026-12-14 | Add expected-work GD exponent 1.367017849053 and handoff from the hybrid rule
+* |   a9ee71ed | 2026-12-15 | Merge pull request #7 from parrilo/average-work-best-rates-20261211
+|\ \  
+| * | 6d2b39da | 2026-12-11 | Add a short note on the three parameterizations
+| * | e889c856 | 2026-12-11 | Average-work fan: best verified rate at each cap (11 Dec)
+* | | 4f3cf3ed | 2026-12-14 | Remove Dec14_StrongerLB_1.498
+* | | b3ff9cde | 2026-12-14 | Improve randomized GD lower bound to every q > 1/0.66747
+| |/  
+|/|   
+* | 0b4d509e | 2026-12-14 | Improve randomized GD lower bound to 1.499
+* | 3edaa077 | 2026-12-14 | Add randomized GD upper bound with exponent 1.3667
+* | 41d96f62 | 2026-12-14 | Add illustrated 14/9 lower bound for randomized GD
+|/  
+* 4dd7f81d | 2026-12-08 | Add asymptotic periodic stepsize constructions and certificates
+* d04c34f4 | 2026-12-07 | Add three- and four-step periodic convex schedules and certificates
+* 68062b8e | 2026-12-07 | Publish fixed average-work recurrence and all-cap certificate reduction
+* dc3e7863 | 2026-12-04 | Add two-step analysis and reproducible proof certificates
+* 9c59ea13 | 2026-12-04 | Add repeated-pair analysis and summary
+* a6242429 | 2026-12-04 | Add periodic_convex folder
+* 08b54bdc | 2026-12-04 | Add randomized stepsize lower-bound PDF
+* b3a52238 | 2026-12-04 | Add Jason folder
+* f8145f25 | 2026-12-04 | Added HTML 2-step optimal distribution and better writeup
+*   874a8b5e | 2026-12-03 | Merge branch 'main' of https://github.com/parrilo/QuickSilver
+|\  
+| * 358c4262 | 2026-12-02 | Correct average-work certificate search scope
+| *   b7ff03a9 | 2026-12-02 | Merge pull request #6 from parrilo/codex/certificate-tests-20261202
+| |\  
+| | * 5992c7b8 | 2026-12-02 | Add certificate-shape tests and update average-work PDFs
+| |/  
+| * 77f6065d | 2026-12-01 | Publish average-work fan note and reproducible tests
+| * 8cec3e49 | 2026-11-27 | two critiques
+| * 5e7238a6 | 2026-11-27 | Add self-contained overview notes on max/expected-work and 1- vs 2-phase structure
+| * 0cce62db | 2026-11-26 | Add Part 4 notes: 55-digit interval dual upper bound, free-geometry check, and expected-work analytic solution
+| * 7112ea06 | 2026-11-26 | Add exact lock-free two-phase KKT BVP solver and update Part 3 notes
+| * 02e306cf | 2026-11-26 | Add Part 3 first-principles parameter reduction notes and 5-parameter unified d=1 certificate verifier
+| * e3eaa8a0 | 2026-11-26 | Add Antigravity notes and verifier for the five structural laws of d=1
+| * 377a4fac | 2026-11-26 | Add Antigravity notes and cutoff-free solver for d=1 level-15 numerics mirage
+| * 0903f9de | 2026-11-26 | CompactNotes: prefix-tree certificate is complete without expansion
+| * bceaa452 | 2026-11-25 | Update the paper "Acceleration that beats Silver" at the root
+| * 63be38ab | 2026-11-25 | Add the paper "Acceleration that beats Silver" at the root
+| *   ab01b27e | 2026-11-25 | Merge pull request #5 from parrilo/limit-rate-note-revised-20261125
+| |\  
+| | * a115aa2a | 2026-11-25 | Add the 25 November runs on the structure of the certificate at k = infinity and at finite caps
+| | * d0094519 | 2026-11-25 | Revise the limit-rate note: review notation, C1 to C5 first, fits at caps 40 to 96
+| |/  
+| *   fc7dd479 | 2026-11-24 | Merge pull request #4 from parrilo/codex/limit-rate-note-20261124 (mit/main, mit/HEAD)
+| |\  
+| | * bea60e71 | 2026-11-24 | Publish limit-rate note with complete research and verification sources
+| |/  
+* / 3dac1234 | 2026-12-03 | Added work from Henry
+|/  
+*   ea7bb1e8 | 2026-11-23 | Merge branch 'main' of github.com:parrilo/QuickSilver
+|\  
+| * e1c950af | 2026-11-23 | CompactNotes: basics of randomized schedules (parametrization, rates, certificates, prefix trees)
+| * 623ec94c | 2026-11-21 | Show join outcomes as paths to terminal leaves
+| * b7a6f504 | 2026-11-21 | Label partition outcomes by stopping depth
+| * d0215747 | 2026-11-21 | Add interactive explainer for the d=k=1 partition tree
+* | ade66e85 | 2026-11-23 | Merge branch 'main' of github.mit.edu:parrilo/GradientDescent
+|\| 
+| * e90910c3 | 2026-11-19 | Beyond-silver explainer: escape < in the potential's sum (was parsed as an HTML tag)
+| * 3e6857e4 | 2026-11-19 | Beyond-silver explainer: fix canvas heights compounding on HiDPI screens
+| * a1b06e43 | 2026-11-19 | Beyond-silver explainer: let two long inline formulas wrap at phone width
+| * 3598b767 | 2026-11-19 | d1fixed NOTES: section 9, per-level optimization of gamma_c (N=20)
+| *   adffab99 | 2026-11-19 | Merge branch 'claude/random-stepsize-structure-20261112'
+| |\  
+| | * 08e94ee3 | 2026-11-19 | Beyond-silver explainer: declare UTF-8, typeset sub/superscripts, fix ruler label overlaps
+| * |   201ce5ea | 2026-11-19 | Merge codex/fan-rules-log-retention-20261119: log-retention fan fit and transition matrices
+| |\ \  
+| | * | 229b108d | 2026-11-19 | Document log-retention fan fit and transition matrices
+| * | |   1ec3e10f | 2026-11-19 | Merge numerical-rate-1-3553200: October 9 laws at 1.35532 (64 atoms) and 1.35520 (56 atoms)
+| |\ \ \  
+| | * | | b2d97746 | 2026-10-09 | Publish numerical rates 1.35532 (64 atoms) and 1.35520 (56 atoms)
+| * | | |   544bfb44 | 2026-11-19 | Merge pull request #3 from parrilo/claude/random-stepsize-structure-20261112
+| |\ \ \ \  
+| | * \ \ \   937fc47c | 2026-11-19 | Merge pull request #2 from parrilo/main
+| | |\ \ \ \  
+| | |/ / / /  
+| |/| | | /   
+| | | |_|/    
+| | |/| |     
+| * | | |   d4552d4a | 2026-11-19 | Merge branch 'main' of github.com:parrilo/QuickSilver
+| |\ \ \ \  
+| | |_|_|/  
+| |/| | |   
+* | | | |   c60d6180 | 2026-11-19 | Merge branch 'main' of github.com:parrilo/QuickSilver
+|\ \ \ \ \  
+| |/ / / /  
+|/| / / /   
+| |/ / /    
+| * | | 48a0ecbf | 2026-11-19 | Merge branch 'claude/random-stepsize-structure-20261112'
+| |\| | 
+| | * | 4e18539d | 2026-11-19 | Add interactive Beyond the Silver Rate explainer; d=1 per-level gradient tools (mit/claude/random-stepsize-structure-20261112)
+| * | | 62ef8dc2 | 2026-11-19 | Merge pull request #1 from parrilo/claude/random-stepsize-structure-20261112
+| |\| | 
+* | | |   bd38f68a | 2026-11-18 | Merge pull request #42 from parrilo/fan-rules-plot-20261117
+|\ \ \ \  
+| * | | | 50f56cad | 2026-11-17 | Fan rules plot: draw Rule 1 at cap 45 like every other point
+| * | | | e7332200 | 2026-11-17 | Fan rules document: table of the readings of Rule 1's loss at cap 45
+| * | | | 8fc289a0 | 2026-11-17 | Fan rules plot: add Rule 1 at cap 45
+| * | | | 2bdb7009 | 2026-11-17 | Fan rules document: add the constant fan, the certified rates and Rule 5 at large caps
+| * | | | f4177e95 | 2026-11-17 | State the solver and checker tolerances in the document and the README
+* | | | | d0c0d437 | 2026-11-17 | Merge pull request #41 from parrilo/fan-rules-plot-20261117
+|\| | | | 
+| * | | | 7c863d06 | 2026-11-17 | Compare five fan rules: system (5) with theta and c together is the most promising
+|/ / / /  
+* | | |   cf0f3f8e | 2026-11-15 | Merge pull request #40 from parrilo/claude/d1-tail-modes-20261115
+|\ \ \ \  
+| * | | | 2dc7264d | 2026-11-15 | d=1 tail map: identify the eigenmodes; fix the section 5 decay rate
+* | | | |   27e728c7 | 2026-11-15 | Merge pull request #39 from parrilo/recursion-against-free-levels-20261113
+|\ \ \ \ \  
+| |/ / / /  
+|/| | | |   
+| * | | | d9846544 | 2026-11-13 | Correct three statements in the README section of 13 Nov
+| * | | | 185ffc3b | 2026-11-13 | Recursion against free levels at the same cap: report and tests of 13 Nov
+|/ / / /  
+* | | |   98f798b6 | 2026-11-13 | Merge pull request #38 from parrilo/claude/random-stepsize-structure-20261112
+|\ \ \ \  
+| | |/ /  
+| |/| |   
+| * | | edae8389 | 2026-11-13 | Add d=1 fixed-point study of the seven-parameter fan family
+| * | | 0096a3f1 | 2026-11-12 | Add Claude studies: two-step adversary, delay fans, typed joins, chain game, alphabet law
+| |/ /  
+* | |   d77cdab4 | 2026-11-12 | Merge pull request #37 from parrilo/unrestricted-k-20261107
+|\ \ \  
+| |/ /  
+|/| |   
+| * | 3ca90b61 | 2026-11-12 | Publish fan writeups with build packages and numerical evidence
+| * | 7f3e524c | 2026-11-11 | Document fixed-root fan recurrences and geometric rate fit
+| * | 8b692390 | 2026-11-11 | Publish November 11 numerical bests and both recurrence fits
+| * | 932364c8 | 2026-11-10 | Unrestricted d = 1 study, 10 Nov: cap recursion, search from red, refits
+| * | 054fe4f0 | 2026-11-09 | Unrestricted d = 1 study, 9 Nov: the per-cap searches (blue) are beaten
+| * | 3ec7e7c9 | 2026-11-08 | Add unrestricted d = 1 study: every cap k = 1 to 32, and caps 40 to 64
+|/ /  
+* |   420a9e51 | 2026-11-06 | Merge pull request #36 from parrilo/codex/nov06-tests-website
+|\ \  
+| * | 8471152d | 2026-11-06 | Publish November 5-6 studies and website comparisons
+|/ /  
+* |   5f9e4466 | 2026-11-04 | Merge pull request #35 from parrilo/windows-safe-file-names-20261105
+|\ \  
+| * | 791bd02a | 2026-11-05 | Rename 15 files with ':' in their names so main checks out on Windows
+|/ /  
+* | 5be9ad77 | 2026-11-04 | Add 29 Oct - 4 Nov studies and update the certificate comparisons site
+* |   97946702 | 2026-10-29 | Merge pull request #34 from parrilo/report-website-updates-20261029
+|\ \  
+| * | 1e41e28b | 2026-10-29 | Add k = 1 local-optimality section, random-travel appendix and point-view cell
+| * |   86c05769 | 2026-10-29 | Merge branch 'codex/random-travel-study-findings' into main
+| |\ \  
+| | * | c419b94a | 2026-10-28 | Archive random-travel studies, exact findings, and recursive proof note
+| * | |   fdf761a8 | 2026-10-29 | Merge branch 'd1-kinf-rate-1-3120533-20261023' into main
+| |\ \ \  
+| | * | | 167440cd | 2026-10-23 | d = 1, maximum work: rate 1.3120533 for every cap k >= 256, with a birth-death note
+| | |/ /  
+| * | |   855ae9aa | 2026-10-29 | Merge branch 'd1-constant-class-max-work-20261022' into main
+| |\ \ \  
+| | * | | ebc48ae0 | 2026-10-22 | d = 1 constant mass factors, maximum work: certified rates for k = 12 to 48
+| | |/ /  
+| * | | c7ea6e9f | 2026-10-29 | Merge branch 'd1-searches-20261021' into main
+|/| | | 
+| * | | eccc9b10 | 2026-10-21 | Add Joonsoo's d = 1 searches of 2026-10-20 and 2026-10-21 (lean selection)
+| |/ /  
+* | | 27d420ea | 2026-10-29 | Clarify child schedule and iterate notation in certificate report
+* | | eb1465e1 | 2026-10-28 | Add polynomial sampler websites and certificate pattern report
+|/ /  
+* | 1ccb9b76 | 2026-10-21 | d=1 cap threshold: tight layer ends at min(natural boundary ~13, k0-1); a shallow cap pins it, a deep cap leaves the natural boundary.
+* | 2fcf2f50 | 2026-10-21 | d=1: the hub-flow boundary survives per-level geometry optimization (k=16, general support), still between levels 12 and 13.
+* | 30cc43b1 | 2026-10-21 | d=1: the edge saturates exactly at 13 free levels (the boundary layer); more free levels or explicit tail levels change nothing.
+* | 6a7d2c95 | 2026-10-21 | d=1 grid test near the optimal theta (0.065, 0.075): theta_opt ~ 0.068, boundary finite (~level 13, v* ~ 0.157) and moving smoothly through it.
+* | c352fb6b | 2026-10-21 | d=1 grid-spacing test: the layer/tail boundary moves with theta (levels 17/13/10.5), v* drifts 0.175/0.155/0.13; neither a fixed level nor a fixed v.
+* | 43e90a49 | 2026-10-21 | d=1 BVP solution re-evaluated in 50-digit arithmetic: J/v profile and boundary between levels 12 and 13 identical to float64 (~14 digits).
+* | e50f3529 | 2026-10-21 | d=1 boundary-value problem solved without an SDP: gamma* = 1.31205 and the layer energy profile reproduced from a crude start.
+* | ef099e08 | 2026-10-21 | d=1 free per-level geometry ascent (k=16): edge 1.311785 -> 1.311824, geometry stays smooth and nearly self-similar; gain limited by solver resolution.
+* | 574167c4 | 2026-10-21 | d=1 geometry optimality: work saturation binds at every level; edge flat in (w0, theta, c) (< 5e-5); residual non-stationarity only in the first ~3 levels.
+* | 06cee193 | 2026-10-20 | d=1 general-support certificate vs Codex's compact support: general edges approach 1.3120, extra edges carry tiny mass, same hub-flow profile and switch.
+* | 778946bb | 2026-10-20 | d=1: the contact/bulk switch is a max-margin selection below the edge; certificates with J = eps v on every level exist up to gamma*-2e-6.
+* | 64b837b8 | 2026-10-20 | d=1 dual checks: clique complementarity holds; contact dual uniquely determined (linear) by the primal ranges; mu + const is an asymptotic homogeneous mode.
+* | c2ab7e18 | 2026-10-20 | d=1 dual as a chain of 3x3 moment blocks (chordal): gamma* in (1.3120469, 1.3120488); contact blocks rank 2, bulk rank 1.
+* | d53e3803 | 2026-10-20 | d=1 closed KKT system: structurally degenerate; dual (banded moments + J multipliers) essentially unique, primal optimal set a ~27-dim face.
+* | 3b72c9b2 | 2026-10-20 | d=1 adjoint: extended boundary kernel mode confirmed with 80 free levels (not a tail artifact).
+* | 9d9face7 | 2026-10-20 | d=1 adjoint equations: symbolic dual stationarity in local moments, verified on the solver's dual.
+* | 946065ee | 2026-10-20 | d=1 explicit contact recursions: C2 linear in L_{j+1}, C1 quadratic in S_{j+1}; E alone drives the certificate on the contact set.
+* |   003f8a23 | 2026-10-20 | Merge branch 'main' of github.mit.edu:parrilo/GradientDescent
+|\ \  
+| * \   97d068b3 | 2026-10-20 | Merge pull request #29 from parrilo/codex/sampler-best-dk11-coordinates
+| |\ \  
+| | * | cf803733 | 2026-10-20 | Add best d=k=1 join and switchable sampler coordinates
+| |/ /  
+* | | 50d9e910 | 2026-10-20 | d=1 edge KKT: two exact equations per contact level (r W = b^2, b K' = -ww W), gradient-free Riccati recursion.
+* | | d4372e74 | 2026-10-20 | d=1 edge complementarity: per level, Riccati-tight (gradient pivot 0) where J > 0, J = 0 where the PSD is slack.
+* | | 5916a55b | 2026-10-20 | d=1: smooth hub flow J = alpha v^p (no cutoff) matches the best ramp (1.3106-1.3107 capped).
+* | | c5758390 | 2026-10-20 | d=1 extremal structure: hub flow only on the first levels; E, S simple polynomials; L by level recursion.
+* | | 84d80423 | 2026-10-20 | d=1: prescribed hub-flow shapes below the root (polynomial J, proportional split J = mu T).
+* | | 7e0427c0 | 2026-10-20 | d=1 closed forms: zero hub flow below the root; two-parameter closed family certified at gamma = 13/10.
+* | | 6550b375 | 2026-10-19 | Merge branch 'main' of github.mit.edu:parrilo/GradientDescent
+|\| | 
+| * |   110a6ccd | 2026-10-19 | Merge pull request #28 from parrilo/codex/sampler-representations
+| |\ \  
+| | * | 9a484f76 | 2026-10-19 | Explain sampler polynomial, stack and split-state representations
+| |/ /  
+* | | d2fa29ff | 2026-10-19 | d=1: drop the head; root + polynomial tail certified at gamma = 131/100 for all k >= 20.
+* | | 552433d2 | 2026-10-18 | d=1: root + one level + polynomial tail with L != 2cM, certified gamma = 131/100 for all k >= 20.
+* | | 171b61aa | 2026-10-18 | Merge branch 'main' of github.mit.edu:parrilo/GradientDescent
+|\| | 
+| * |   2803902d | 2026-10-18 | Merge pull request #27 from parrilo/codex/polynomial-stack-view
+| |\ \  
+| | * | f6ce3a4b | 2026-10-18 | Use matching descriptive labels for polynomial and tree
+| | * | 28aad3f1 | 2026-10-18 | Show the historical call stack beside the polynomial
+| |/ /  
+* | | fc3a3137 | 2026-10-16 | d=1 tail: affine-L mode and edge summary (head 2 poly tail edge 1.31185; affine tail 1.3109).
+* | | 1ba08822 | 2026-10-16 | d=1: head + stationary tail with general parent coupling (L != 2cM).
+* | | a4433da4 | 2026-10-16 | Merge branch 'main' of github.mit.edu:parrilo/GradientDescent
+|\| | 
+| * | d206ef71 | 2026-10-16 | Stabilize chronological sampler visualization layouts
+* | | 39ce33ed | 2026-10-16 | d=1 certificate structure: the near-edge free head has a head-length-independent bulk that differs from Codex's tail.
+* | | ea4b27e7 | 2026-10-16 | Merge branch 'main' of github.mit.edu:parrilo/GradientDescent
+|\| | 
+| * |   81e8f4ea | 2026-10-16 | Merge pull request #26 from parrilo/codex/polynomial-walkthrough
+| |\ \  
+| | * | af255a09 | 2026-10-16 | Add interactive polynomial-state walkthrough for the 29/12 join
+| |/ /  
+* | | 67ba4039 | 2026-10-16 | Merge branch 'main' of github.mit.edu:parrilo/GradientDescent
+|\| | 
+| * | c98ba3a8 | 2026-10-16 | Add exact chronological silver sampler and interactive walkthrough
+* | | cfee92ed | 2026-10-15 | Merge branch 'main' of github.mit.edu:parrilo/GradientDescent
+|\| | 
+| * | a11946da | 2026-10-15 | Document exact silver sampler and augmented mass correction
+* | | 8af3e836 | 2026-10-15 | Random windows of a fixed step sequence: exact shared-function PEP at n=7 (option 1).
+* | | 6702d69a | 2026-10-15 | Merge branch 'main' of github.mit.edu:parrilo/GradientDescent
+|\| | 
+| * | 923d950c | 2026-10-15 | Add polynomial partition samplers, interactive walkthrough, and mathematical notes
+* | | 15ef19c6 | 2026-10-14 | Two-type (B^3, B^6) head + exact tail: edge gamma ~1.3117 at (0.367, 0.07, 0.493), head 24.
+* | | 84136b64 | 2026-10-14 | d=1 two-type law: restriction tests at k=32 and head + exact two-type tail.
+* | | b514786d | 2026-10-13 | Sequential (urn) structure of optimal stopping laws. d=1 chain (Codex k=24, k=32 free optima): after the root, survival is a two-type mixture of geometrics to 0.1-0.24% (types p=0.585/0.751 at k=32, weights 0.155/0.845), i.e. in scale v=R^gamma a mixture of power laws v^m with m=3.12 and 5.84 (k=24: 3.17, 6.64); a Polya-urn (Beta) mixture fits 6-10x worse (wrong shape: continuation saturates instead of drifting); boundary layer ~12 levels. d>=2: deep partition trees at fixed geometry are numerically unreliable at the edge ((2,8) margins flip sign, check fails), so no conclusion there; scripts and the small-tree q kept.
+* | | d0f2cb9b | 2026-10-13 | Merge branch 'main' of github.mit.edu:parrilo/GradientDescent
+|\| | 
+| * |   74d49ecf | 2026-10-13 | Merge pull request #25 from parrilo/numerical-rate-1-3581500
+| |\ \  
+| | * | d7dfad37 | 2026-10-13 | Publish rate 1.35815 (68 atoms, row-scaled second solve)
+| |/ /  
+* | | 9925d8e4 | 2026-10-13 | Merge branch 'main' of github.mit.edu:parrilo/GradientDescent
+|\| | 
+| * |   0146e87d | 2026-10-13 | Merge pull request #24 from parrilo/numerical-rate-1-3572000
+| |\ \  
+| | * | 56f7ceb9 | 2026-10-12 | Publish rate 1.357798 (68 atoms, row-scaled second solve)
+| | * | ae9e6545 | 2026-10-12 | Publish rate 1.3573 (62 atoms, row-scaled second solve)
+| | * | 6a70710e | 2026-10-11 | Publish rate 1.3572 (63 atoms, row-scaled second solve); correct 1.35702 note
+* | | | 2a597501 | 2026-10-12 | Fixed-distance table: decomposition of the gain. Re-optimized 4-parameter fan baselines ((2,1) 1.305952, (1,4) 1.306651 improve the stopped-run entries); work-saturated free ladder (w0, c, theta_0..theta_{d-1}) reaches 1.313232 at (3,1) and 1.316415 at (4,1), so most of the d >= 3 gain is a non-geometric ladder (ratios 2.59, 2.44, 2.28 from the bottom, top theta ~ 0.3762); the genuine fixed-distance effect is ~1e-4 everywhere; fan + (s0, s1) scalings reproduce the free value at (1,1), (2,1) but not at (3,1), (4,1); no 4-parameter fixed-distance form. Notes paragraph corrected.
+|/ / /  
+* | | 48c4192b | 2026-10-12 | Fixed-distance (free-mass) version of the first (d,k) table entries: masses free, total mass fixed, rate from the expected-work condition added to the SDP as a linear constraint on q (fastfit.fit gains a qineq option); all entries pass the independent checker: (1,1) 1.292589, (2,1) 1.306069, (3,1) 1.313340, (4,1) 1.316462, (1,2) 1.300444, (1,3) 1.304429, (1,4) 1.306769, gains +0.0001..+0.00085 over the work-saturated fan
+* | | 134a6d16 | 2026-10-12 | Clarify correspondence with partition work-fraction notation
+* | | b2cfce2b | 2026-10-12 | Document head-free expected-work construction and open certification questions
+* | | 98282e1f | 2026-10-11 | Free-mass root-only d=1 optimum to 75+ digits (KKT Newton, same three-equation root corner): gamma* = 1.30340856146294440966266338212...; integer-relation tests on all parameters, beta, gamma*, W1 (degree <= 8, height 1e6, 75 digits), joint linear relations, and the work coordinates m^beta: no relations, the optimum is numerically transcendental
+* | | e6d3dc18 | 2026-10-11 | gamma only afterwards for the root-only d=1 family: free masses (a0, V, kappa, B), rate from the expected-work equation; fan edge maps exactly, free-mass edge ~1.303406, rational point proved for every cutoff k >= 20 with gamma >= 1.3034065423 (all certificate data rational); notes updated
+* | | 0fc77e80 | 2026-10-11 | k=1, d=1 fan law (silver-type binary atom + one ternary atom, q ~ (0.762, 0.238), w0 = 0.4381, theta = 0.2554, c = 0.2302): rigorous certificates at gamma = 1.28, 1.29, 1.292, 1.2924 (21 multipliers, 19 nonzero, 4x4 PD block; Codex's verified_lower replay), beating silver by 0.0209
+* | | 5d410ca9 | 2026-10-11 | d=1 notes: new Section 8 on Codex's explicit infinite law (recursion in scale, Riccati invariant, cubic survival), the edge of its root-only family as a square system (root block M0 = 0, gamma* = 1.3031565539, interval-proved points to 1.3031 for every cutoff), and the free-head extension reaching ~1.31205; abstract, status and open problems updated
+* | | d52fed4b | 2026-10-11 | gamma* of the root-only geometric d=1 family as a square system: max gamma s.t. the 2x2 grounded root block M0 = [[r0, b0], [b0, S0]] (tail eliminated via the q-Riccati response W) is PSD, attained at M0 = 0; 7 equations (r0 = b0 = S0 = 0 + rank condition) in 7 unknowns, e eliminable; gamma* = 1.3031565539, KKT residual 2.5e-10, well posed, strict local max
+* | | fedf11a2 | 2026-10-11 | Edge of the root-only geometric d=1 family: gamma* ~ 1.30316, characterized by exactly three active root equalities (r0 = 0: root defect of the weighted product rule vanishes; b0 = 0: root gradient decouples; root position Schur after the tail = 0), all tail and cap conditions slack; interval-proved at gamma = 1.3031
+* | | 357df15c | 2026-10-11 | Push Codex's geometric d=1 family: root-only family limit ~1.3031 (interval-proved at gamma=1.303 and 1.30306 for every cutoff k>=20), bound by the root (r0 and final Schur), energy shape a->0, cubic survival is the heaviest admissible tail; with a free head of 24-32 levels matched to the recursive tail (Codex's infinite_head, formal/numerical) the edge is ~1.31205, the verified finite-depth optimum
+* | | f354632c | 2026-10-11 | Construct and certify a root-only geometric d=1 family
+* | | e6990827 | 2026-10-11 | Dyadic chain (w0 = theta = 1/2, c = 1, the analogue of silver's 2^k-1 horizons): the depth-k atom alone certifies gamma_s with no remainder and a closed-form recursive certificate in Z[sqrt2] (P(n_j)=u^2j, U(n_j,n_i)=u^(2i+1), I(n_i,n_j)=2u^(2i-j-1), ...; u = 1+sqrt2), k^2+5k+5 multipliers, verified exactly for k <= 30; recursion = refine the deepest terminal; no gamma_s certificate on the D=0 curve off theta=1/2; notes, results and explorer updated
+* | | c6c5d590 | 2026-10-11 | d=1 explorer: declare utf-8 at the top so the local file renders correctly (the published copy gets the charset from the artifact skeleton)
+* | | 765103e1 | 2026-10-11 | d=1 explorer: replace Unicode sub/superscript glyphs (missing from the page fonts) with sub/sup markup and positioned SVG tspans; render TeX-style ledger and family labels as markup; math-font fallback in the mono stack
+* | | 28f042ac | 2026-10-11 | d=1 chain explorer page (published artifact): live closed-form geometry and budgets, tree with toggleable certificate-support families (kept / proved droppable / required), collapsed-point rho_j and weighted product rule with verified q, theta-c plane with product-rule roots and theta_b(k), status ledger and open problems; data extractor and a script/logic check
+* | | 8707be94 | 2026-10-11 | d=1 notes: new sections on the product rule (pricing thresholds, one-ternary closed form, collapsed-point necessity proof for all k, forced progress multipliers, mixed regime and theta_b, onset) and on certificates of the long-chain optimum (Codex's interval-verified lower bounds to 1.3120483 at k=32, weighted product rule and flow identity, compact and smaller interval-proved supports); status rewritten with retracted claims and open problems; sqrt3-1 coincidence resolved
+* | | 51f2f355 | 2026-10-11 | Smaller verified d1 supports: compact minus I(n_k,n_{k-2}), I(n_k,n_{k-3}) and minus all ancestor links I(t_i,n_j), j<i, re-solved and interval-proved (Codex verified_lower pipeline, python-flint replay) at k=16, 24, 32 with 553, 1117, 1873 variables = (3/2)k^2+(21/2)k+1 at the same verified exponents; root/shallow hub links, descendant I(t,n), U(t_i,n_k) and long-range U(t,t) are needed; in-place zeroing fails (margin 1.8e-7); notes corrected per Codex d471448 (scaling bug, forced-face and rank overclaims, positions/relax claim, dyad argument, theta_b, c^j/v_j)
+* | | d471448a | 2026-10-11 | Verify d1 lower certificates and reconcile boundary support claims
+* | | 6a1e43e3 | 2026-10-11 | Gauge-invariant boundary structure: the boundary dual's tight set equals Codex's compact support minus I(n_k,n_{k-2}), I(n_k,n_{k-3}) at k=16, with strict complementarity against the verified witness (only those two multipliers vanish); the witnesses' remainder has a ~17-dim near-null space carrying one direction per level for the first ~15 levels plus the deepest nonterminal, independent of k = 16, 24, 32
+* | | a260ee24 | 2026-10-11 | Sharper Gram tests near the collapsed point: orthogonal-position deformation gives no sharpening (1.97258e-3 vs 1.97333e-3 at k=16; positions orthogonal to gradients only relax terminal U); dual cone has kernel tangents, plausibly why pure-PSD probes need huge positions (tangent SDP itself numerically unusable); Codex's boundary duals are far from collapsed but their eigen-structure is gauge-dependent (k16 vs k32 representatives differ), only rank ~15 and functional values are intrinsic
+* | | 259e5a4d | 2026-10-11 | Notes: collapsed point kills U only for nonroot sources (root-source U excluded with zero multipliers), and is a Gram-lifted test point, not a realizable function; integrate Codex 4e4edee (independent confirmation of the weighted product rule, generating-function form, two-geometric law passes; rank counts refer to different systems)
+* | | 9255eb59 | 2026-10-11 | Reconcile with Codex 1ba1c71: R_aa equals the independently reconstructed Q[g_a,g_a] (1e-16) and <Q, X_collapsed> = a_root^2 - sum q rho^2 exactly, so the weighted product rule is genuine; hub certificates re-verified with repair + independent check (theta 0.1 k 3,5,8; 0.2 k 4; 0.05 k 14, 20), k = 26 claim withdrawn; theta = 0.05 is in the mixed regime at k = 20, 26; earlier locality and hub-rate claims marked retracted
+* | | 4e4edeeb | 2026-10-11 | Investigate richer d1 Gram tests and document dual verification limits
+* | | 8c9d4b93 | 2026-10-11 | Forced P multipliers: coefficient matching gives e_a = M_a^2 lambda_P(a) = sum_children (beta/M)^2 e_child + R_aa, e_terminal = q; for the silver chain (positions-only Q) this proves Codex's c^(2i) E_i = sigma^2 on the whole face; on Codex's verified k = 16, 24, 32 witnesses row sums, terminal values and root value match exactly, defects R_aa >= 0, and the collapsed instance yields the weighted product rule sum_j q_j rho_j^2 <= M_root^2 (slack 2.7-2.9% at the optimum)
+* | | 038fa90c | 2026-10-11 | Collapsed instance proves the product rule's necessity for all k: equal positions and values, gradient norms propagated by M_child |g_child| = beta_child |g_parent|; all constraints, Q and P_B vanish for every c, and the deep target equals sigma^2 - (c^k H_k/v_k)^2 (checked to 1e-15 for k <= 12); the rule says the deep terminal's gradient equals silver's
+* | | 1ba1c71c | 2026-10-11 | Document d1 modular reductions, compact certificates, and hub scaling
+* | | ec0704d1 | 2026-10-11 | Hub certificate rates are not intrinsic: every constraint is tight at the worst instance in the deepest-atom regime, so the multiplier face is large; in the min-norm certificate n_k couplings follow the chain law r^(-i), t0 couplings are raw-constant, n0 couplings a root boundary layer; exact one-cell-per-level ansatz (chain-only or family-specific) invalid for k >= 20
+* | | be86141f | 2026-10-11 | Depth profile of the hub certificate: P(n_i) multipliers scale exactly as (cB)^(-2i) and the bulk link U(n_i, n_{i-1}) follows the same law (self-similar bulk); root couplings are a boundary layer, n_k is a genuine hub, t0 is essential; hubs {n0, t0, n_k} + band 1 valid to k = 26 at theta = 0.05; exact periodic ansatz fails beyond k ~ 14-20 because hub couplings decay at a different rate
+* | | 0c510dbc | 2026-10-11 | Signed product-rule certificates: the local band-2 identity is only linear (negative multipliers for k >= 3); a valid certificate uses nearest-neighbour chain terms plus two hubs (root side n0, t0 and the deepest nonterminal n_k, each coupled to every node) and a global positions-only remainder: O(k) multipliers, valid at theta = 0.1 (k = 3, 5, 8), 0.2 (k = 4, 6), 0.3 (k = 2, 3)
+* | | 2652e151 | 2026-10-11 | Product-rule certificate is local: constraints between nodes at most two levels apart plus a remainder on adjacent levels suffice (modular check, k = 2..20); unknowns and rank both grow by 10 per level, nullity 4 at every depth: a level-by-level (transfer) recursion. Deepest-atom regime boundary theta_b(k) = 0.377, 0.307, 0.261, 0.229, 0.205, 0.185 for k = 2..7: the regime vanishes as k grows
+* | | 5dba9a2c | 2026-10-11 | Document and stabilize degree-one partition-chain experiments
+* | | f05ca08c | 2026-10-11 | Modular check of the product rule: reduced-cost system over F_p (two primes, both roots of 2); on random points of c^k H_k/v_k = sigma the system is consistent, off it inconsistent, for every k up to 20; rank grows exactly as 21 + 13(k-1) + 3(k-1)(k-2)/2
+* | | 157b03b6 | 2026-10-11 | Fix k=2 system size in silver_chain_product.txt
+* | | fa93d243 | 2026-10-11 | Product rule c^k H_k/v_k = sigma proved symbolically for k = 2, 3 (factor of the consistency determinant over Q(sqrt2)[A,B,c], paired with its -sigma twin) and k = 4 (exact divisibility of the nonzero 11x11 bordered determinant); numeric consistency at the chain thresholds for k = 3, 4
+|/ /  
+* | ee8956aa | 2026-10-11 | k=2 chain threshold in closed form: deep regime factor is exactly c^2 H2/v2 = sigma (symbolic proof of the product rule at depth 2); mixed regime is one irreducible factor of degree 7 in c (67 terms in the per-atom products p1, p2), through p1 = p2 = sigma; regime boundary p2 = sigma, p1/sigma = (c^4+c^3-c+1)/(c^3+c) at theta_b = 0.37672690, confirmed by pricing
+* | 48e03a81 | 2026-10-11 | Chain threshold mechanism: in the deepest-atom regime c* is exactly the consistency point of the reduced-cost system (deep atom target in span(P_B, tight K, Q(z))); in the mixed regime the worst instance gains one direction, the intermediate node's output z_n1, and with that support the primal system is consistent only at c* (to 1e-10): both regimes are algebraic
+* | 50cf8df8 | 2026-10-11 | Chain pricing against silver: the chain threshold c*_k(theta) is the root of the deepest atom's product rule c^k H_k/v_k = sigma whenever the worst instance's dual weight sits on the deepest atom (exact to 1e-8 for theta=0.2, k<=6; theta=0.3, k<=3); past that a mixed regime saturates the threshold (0.6229 at theta=0.3); rule roots tend to (1-theta)^gs as k grows; explains the measured chain thresholds
+* | e6a03730 | 2026-10-11 | Onset past the silver threshold is linear with a jump in the ternary weight: at c* a whole segment q_T in [0, q0] certifies gamma_s (q0 = 0.37639 at theta=1/2, 0.58289 at theta=0.3), and below c* the endpoint q0 is selected; gamma* - gamma_s = kappa(q0) (c*-c)/c* with q/kappa(q) affine in q (one worst instance on the segment)
+* | 875e4f01 | 2026-10-11 | Closed-form silver threshold for one work-saturated ternary atom: c* is the smaller root of T c^2 + (T+V-sqrt2) c + sigma V = 0 (T = theta^gs, V = (1-theta)^gs), equivalently (h/t)(H/v) = sigma; matches the pricing threshold to 1e-12 for theta <= 0.72; at theta = 1/2 the roots are sigma and 1
+* | 54907144 | 2026-10-11 | Invariants of Joonsoo's near-optimal laws: per-node sizes are pinned in proportion to their size (pieces with work > 0.1 return within 2%, below 0.03 they stay 20-25% off and bridges/conditional probabilities up to 100%+); law averages (E sum a^2 ~ 0.30, E sum alpha) hold to ~1e-3; the large-piece skeleton (root ~0.20, sibling fractions ~0.18 and ~0.06, bridge/mass ~0.65-0.73) agrees between the 31- and 63-atom trees
+* |   5c96789a | 2026-10-11 | Merge pull request #23 from parrilo/numerical-rate-1-3570200
+|\ \  
+| * | cb31b362 | 2026-10-11 | Publish rate 1.35702 (63 atoms) proved under numerical tolerance; a local optimum on its tree
+|/ /  
+* | 584785f4 | 2026-10-10 | k=1 tail exponent, numerical extraction: d=14,16 ladders at rho=2.197 not solvable in double precision (scaling spans 14 decades); rho=1.6 ladder shows period doubling (weight on every other atom, effective spacing rho^2); two-mode fits give beta in 0.74-0.85, not converged
+* | 2b0f04f6 | 2026-10-10 | k=1 tail: gamma_root misread isolated solver failures as negative margins (d=10 gamma* is 1.3174788, not 1.3174567); margin_at now retries at jittered gamma
+* | 636b04bf | 2026-10-10 | k=1 tail, dual side: equal atom prices hold to 5 digits; adversary gradient at tail nodes tends to the root gradient; complementarity rows g_n(i) couple the inner chain (P(n), I(n,n)) and the terminal group (q, U(t,.)) at comparable size, so their exponents must coincide asymptotically (not yet converged at d=10)
+* | 6ef0491f | 2026-10-10 | k=1 tail: whitened remainder is stationary block-Toeplitz along the ladder; adversary rank 3 localized at the head; inner (z_n,g_n) and terminal (z_t) chains decouple asymptotically; tail blocks strictly positive
+* | 8bfd867a | 2026-10-10 | k=1 tail: full Jacobi whitening (JEPS) makes long ladders solvable (diagnostic); tail weights q ~ theta^beta, beta ~ 0.78 independent of rho; multiplier exponents and dominant balance: node rows (P(n), U(n,n), I(n,root), I(n,n)) balance at theta^0.58 without q, terminal rows (P(t), U(t,.), I(t,n), q) at theta^beta
+* | 1b2cf176 | 2026-10-10 | fastfit: optional row equilibration (ROWEQ), kernel-row factor (KFACTOR), column-scaling floor (FLOOR), defaults unchanged; none certifies deep k=1 ladders: margin there is structurally of the order of the smallest mass
+* | d3ddc60a | 2026-10-10 | Run logs: k=1 long ladders, long-chain threshold, deep-run evaluations
+* | db6ff756 | 2026-10-10 | k=1 ladder: multiplier ratios along the ladder (d=8 boundary certificate, d=10 diagnostic); stalled plain solve accepted as scaling reference (fit accept_any); d>=12 not certifiable (kernel residual from tiny masses)
+* |   764e6e64 | 2026-10-10 | Merge pull request #22 from parrilo/numerical-rate-1-3568870
+|\ \  
+| * | 1b8b2b7c | 2026-10-10 | Publish rate 1.356887 (63 atoms) proved under numerical tolerance; not a fan law
+|/ /  
+* | 6f8f10e8 | 2026-10-10 | k=1 limit: geometric-ladder weights ansatz (root + top atom + geometric tail, xi=0.611) loses only 1.8e-5 at d=8; direct d>=10 solves fail numerically
+* | 1744199b | 2026-10-10 | k=1 threshold at theta=0.6, 0.7; notes rebuilt
+* | a20a3541 | 2026-10-10 | Depth-one family k=1: multistart fan optima for d<=8 (gamma* -> ~1.31748, old d=2 value was a local optimum), power-law weights, bifurcation from silver for one ternary atom (c*=sqrt2-1 at theta=1/2, nearly linear threshold); notes section, Joonsoo comparison, long-chain thresholds to theta=0.075
+* | 00d8641f | 2026-10-10 | Document strict degree-one partition chain and geometric stopping tests
+* | d09726bb | 2026-10-10 | Notes on the fan family on partition trees and the d=1 chain: exact chain geometry (A, D invariants), silver as the root atom, bifurcation at c=sqrt(2)-1, (theta,c) bifurcation diagram (threshold is not the neutral curve away from theta=1/2)
+* | 77879fd5 | 2026-10-10 | d=1 chain: silver rate log2(1+sqrt2) recovered as the root atom at theta=1/2; chain atoms help exactly below bridge ratio c*=sqrt(2)-1 (silver's own bridge/mass ratio); theta profile; Markov and monomial q ansatz tests; 7-parameter geometry on partition (3,3)
+* |   6700a157 | 2026-10-10 | Merge branch 'main' of github.mit.edu:parrilo/GradientDescent
+|\ \  
+| * \   3a523296 | 2026-10-10 | Merge pull request #21 from parrilo/codex/numerical-rate-1-35619
+| |\ \  
+| | * | 06e38c2a | 2026-10-10 | Publish rate 1.35619 proved under numerical tolerance
+| |/ /  
+* | | 18389627 | 2026-10-09 | Merge branch 'main' of github.mit.edu:parrilo/GradientDescent
+|\| | 
+| * | 174a8300 | 2026-10-09 | Bound four-child fan tail and verify certificate extensions
+* | | 1375ac71 | 2026-10-09 | Partition trees: optimal q and certificate on regular d-ary fan trees live on non-increasing fan-index paths; partition-tree gamma* table (first batch); explainer page section with regular vs partition trees and (a, alpha) tooltips
+|/ /  
+* |   3005fddd | 2026-10-09 | Merge pull request #20 from parrilo/codex/numerical-rate-1-35582
+|\ \  
+| * | 82ba12ba | 2026-10-09 | Document compact geometry restrictions at rate 1.35582
+| * | 046e234b | 2026-10-09 | Publish rate 1.35582 proved under numerical tolerance
+* | | 748a4bb0 | 2026-10-09 | Full d-ary fan trees: (2,4) >= 1.33177, (5,2) >= 1.33765 (checker PASS; optimizer stopped by time budget)
+* | | 52e4f3a1 | 2026-10-09 | Self-similarity test on a homogeneous geometric-fan law (3-ary, depth 3, gamma* 1.308688, checker PASS); full d-ary trees (2,2) 1.31982, (2,3) 1.32779, (4,2) 1.33525; deep run 57 atoms
+* | | 22489251 | 2026-10-09 | (alpha, a) export of the 45-atom boundary law; branching-ratio, homogeneous-row and self-similarity test scripts
+* | | 786afb25 | 2026-10-09 | Explainer page for law / certificate / adversary with real 45-53 atom data; 53-atom boundary certificate (depth-5 fan): change beyond ancestor level 2 is <= 0.6%
+|/ /  
+* / dce2ece8 | 2026-10-09 | Deep truncation sequence with boundary certificates (spine_deep.py, resumable gamma* search); ancestor-level locality diagnostics; boundary certificates reproduce to 1e-5 across independent solves
+|/  
+* 4e0fa0d4 | 2026-10-09 | Check Joonsoo's 1.35505/1.35489: checker passes; independent solve at the 54-atom geometry succeeds directly (margin 2.9e-6), binding on B
+* 28d04a68 | 2026-10-09 | Locality along the truncation sequence: in near-boundary certificates the effect of one added fan decays to 2-7% at tree distance >= 4; analytic centers are not local; Joonsoo's 1.354532/1.354705/1.35492 checked
+* d14c3ef0 | 2026-10-08 | Analytic-center (max log det + weighted log barrier) canonical certificates by damped Newton; Geometry takes a gamma override
+*   88530534 | 2026-10-09 | Merge pull request #18 from parrilo/numerical-rate-1-3550500
+|\  
+| * ea7c4ecf | 2026-10-08 | Publish numerical rates 1.35505 (54 atoms) and 1.35489 (44 atoms)
+|/  
+*   0bdea5d2 | 2026-10-08 | Merge pull request #17 from parrilo/numerical-rate-1-3545320
+|\  
+| * 5e32d3c8 | 2026-10-08 | Publish numerical rates 1.35492 (54 atoms) and 1.354705 (44 atoms)
+| * 83d78fd0 | 2026-10-08 | Publish numerical rate 1.354532 with 45 atoms
+* | e47d015a | 2026-10-08 | Truncation sequence of one frozen kernel law (5-45 atoms): gamma* rises to the law's rate; through-weights converge toward the root, bulk multipliers and net cross entries do not (confounded by per-tree gamma* and non-canonical interior-point solutions)
+|/  
+* 20b96ff1 | 2026-10-08 | Check Joonsoo's 1.353768 and 1.35412 laws: checker passes, independent solve matches, binding on B, QP fill from the record certified
+* 8bf2391c | 2026-10-08 | Truncation-sequence driver for one frozen kernel law, cross-tree comparison (multipliers, net cross entries, gradient diagonals), structural-support option for reduced rigidity
+*   d8761eb6 | 2026-10-08 | Merge pull request #16 from parrilo/numerical-rate-1-3537680
+|\  
+| * 44501324 | 2026-10-08 | Publish numerical rate 1.35412 with 42 atoms
+| * 81fd48b6 | 2026-10-08 | Publish numerical rate 1.353768 with 39 atoms
+* | 755ab1c8 | 2026-10-08 | Document signed cross-column balance and affine moment
+|/  
+* e63c0d0e | 2026-10-08 | Finite-size tests: scaled reduced-rigidity ladder (freedom tracks the interior-point support, not size), free directions vanish toward the root on the deepest tree, cross-entry cancellation uniformly partial at every reach
+* 3aad1f28 | 2026-10-08 | Reduced-problem rigidity (laws barely constrain it; with Q_B fixed 116/23 free directions on 34/43 atoms); cross identity confirmed independently; exact cross-entry cancellation is infeasible
+* 1eb83d66 | 2026-10-08 | Document exact inner position-gradient cross entry
+* 8db2e4ef | 2026-10-08 | New rate 1.3535708: binding still on the collapsed-terminal subspace; QP fill from Joonsoo's record passes the checker; relate the Schur-direction notes (cross entry C_tj) to the reduction
+*   47bc73c8 | 2026-10-08 | Merge pull request #15 from parrilo/codex/unrestricted-rate-20261008
+|\  
+| * 5a99b45d | 2026-10-08 | Label rate as proved under numerical tolerance
+| * 5faa9edc | 2026-10-08 | Publish unrestricted numerical rate 1.3535708044528316
+* | 97afa0d6 | 2026-10-08 | Collapsed terminals: certificates bind only where all terminals coincide; terminal blocks are seen there only through marginals; every terminal-endpoint multiplier follows from a convex QP on the reduced problem (certified on 29, 34, 39, 43 atoms)
+|/  
+* d70e3ec2 | 2026-10-08 | Derive Schur directions and terminal transport relation
+* 07b67167 | 2026-10-08 | Document conditional Schur probe for terminal factors
+* 6ab52c29 | 2026-10-08 | I(T,inner) at large n: two rank-one terms per class certify on 29-43 atoms; terminal profile = identity-derived totals (no fit); inner profile per class is the open ingredient (simple node laws fail)
+* 2c117bab | 2026-10-08 | Size ladder (13-43 atoms): budget law universal, U(T,T) rank-one with off-diagonal row totals everywhere, closed column law degrades on small trees, derived I(T,inner) not transferable; conservation law fixes rho*; exact certificate with the U(T,T) law at 196799/145414 (ACCEPT_EXACT, re-verified)
+* 0e309102 | 2026-10-08 | Cross-branch inner couplings: failure is node-indexed (25 directions on 25 distinct inner nodes, 23 terminal parents); cross-branch U,I rows from terminal parents certify (65%), from the 25 nodes alone not
+* 73a09a8c | 2026-10-08 | Note: rigidity and slack-matrix structure section; cross-branch inner couplings are essential, come from U(N,N) itself, and are not of transport type
+* 27d5f856 | 2026-10-08 | Structured certificates inside the conjectural family: L1/trace objectives find no sparse or low-rank Q; inner-inner blocks carry 84-91% of their mass on child->parent pairs, but local/path supports are infeasible (cross-branch inner couplings essential)
+* 2d9fa6df | 2026-10-08 | Rigidity inside the conjectural family (43 atoms): 687 free columns, nullity 335 under the identities (all in I(N,N), U(N,N), I(T,N) inner weights), 3 with Q fixed
+* 50c678a6 | 2026-10-08 | Slack-matrix structure diagnostics: diagonal gradient block, gradient elimination to a K x K position Schur complement; not low-rank, not sparse, not a Laplacian, not hierarchically low-rank
+*   624f8edb | 2026-10-08 | Merge pull request #14 from parrilo/codex/product-certificates-20261008
+|\  
+| * 16951c43 | 2026-10-08 | Publish numerical product-restricted certificates and current best
+* | ed68a1d4 | 2026-10-08 | Rigidity diagnostics: linear identities leave 2766 of 3070 support dofs free; fixing Q leaves 24; the tight subspace of Q (16-32 vectors) leaves 1232-319
+|/  
+* 4bc8d321 | 2026-10-08 | I(T,inner) inner weights: no primal node law and not pinned by the inner-node identity (0.2% of its terms); scalar dual potentials follow an approximate node law in the time coordinate, consistent across geometries
+* 40c8b933 | 2026-10-08 | I(T,inner) terminal totals derived from the kappa=1 U law + row budget + column identity (match to 0.1-0.3%); both blocks by identity-derived node data pass at 1.3501 with 83% of the free margin; kernel law needs a second rank-one term per class
+* 001f8fdc | 2026-10-08 | kappa = 1: U_ts = P_t k_T(a_t) W_s sqrt((1-a_s)(1-w_s))/w_s with no free parameter passes the checker on all three geometries (99.6% / 96% of free margin)
+* 52b41764 | 2026-10-08 | Both blocks by node laws: parameter-free U(T,T) + single (1-a) I(T,inner) law (alternation) passes at 1.3501 (36% of free margin); note section on the balanced transport structure and the parameter-free law
+* c3632236 | 2026-10-08 | Add terminal transport and simple-fan experiments
+* 93d75bd7 | 2026-10-08 | Parameter-free U(T,T) law: U_ts = kappa P_t k_T(a_t) W_s(1-a_s)/w_s (kappa ~0.9 on all geometries) recovers ~100% of the free margin at 1.3501 and the kernel law (checker), and passes the checker on the 196799/145414 geometry
+* 3ddc7d44 | 2026-10-07 | Balanced-kernel test (terminal_transport_conjectures Guess 1): with free-solution marginals, U(T,T) = x_t y_s (K=1) keeps 96-97% of the free margin on both geometries; pairwise kernels add ~1%
+* 6c5f576e | 2026-10-07 | Terminal-routing U(T,T) law: same two constants (R_m^-1.7, depth 0.07) certify 1.3501 (98% of free margin) and the kernel law 1.35068 (30%)
+* 45fd0ebe | 2026-10-07 | terminal conjectures
+* f611553f | 2026-10-07 | Restricted-SDP test of the terminal-routing U(T,T) law (u_tt notes): with only c free it certifies 1.3501 at 87% of the free margin; c=-1 best on both geometries
+* a5a890f4 | 2026-10-07 | Spine certificates: I(T,inner) is a transport plan (additive prices); node-law I(T,inner) and branch-factor U(T,T) certify; both blocks by rules pass the checker at 1.3501
+*   9730bbd0 | 2026-10-07 | Merge pull request #13 from parrilo/codex/exact-rate-196799-145414
+|\  
+| * 7e5c2f48 | 2026-10-07 | Publish exact rate 196799/145414 with 39 atoms
+|/  
+* bd549acd | 2026-10-07 | Document terminal U routing diagnostics
+* e41e7719 | 2026-10-07 | exponents note
+* 97f8507e | 2026-10-07 | Note: spine coordinates for joining certificates (fragmentation view of the dual side)
+* 0b99e1e9 | 2026-10-07 | Spine rules: one-profile U(T,T) power law certifies 1.3501 (checker); kernel geometry ascent; relation-split I(T,inner) dictionary and pricing diagnosis
+* 29ea8ccc | 2026-10-07 | Spine test on the accurate fastfit solver: U(T,T) replaced by a 32-profile spine dictionary passes the checker at 1.3501; I(T,inner) rule does not
+*   0d7a0c97 | 2026-10-07 | Merge pull request #12 from parrilo/codex/sparsify-exact-rate-38
+|\  
+| * be5ea260 | 2026-10-07 | Sparsify exact rate certificate from 47 to 38 atoms
+|/  
+*   0f36a587 | 2026-10-07 | Merge pull request #11 from parrilo/codex/exact-rate-and-september-archive
+|\  
+| * c63e0c6b | 2026-10-07 | Publish exact rate 143663/106194 and archive September results
+|/  
+* e23f014a | 2026-10-07 | Spine-collapse test of certificate blocks: U(T,T) follows a one-profile power law in (W, a) to ~97% of the margin gap; I(T,inner) does not
+* 03976623 | 2026-10-07 | Add durable job guard (ClaudeExplanations/safe_run_mac.py); ignore .venv and LaTeX by-products
+* 2facf23f | 2026-10-07 | Fan note: add the R-dependent kernel (1.3506754 at 39 atoms) and the dual-side structure
+* 5ace7b5a | 2026-10-07 | Geometry ascent of the 43-atom 1.3501 menu to 1.3503144; robust pricing; saturation
+* 092e258f | 2026-10-07 | new ansatz, don't understand the difference
+* 0e292b15 | 2026-10-06 | Kernel ansatz: 7 parameters, 39 atoms, adaptive depth certifies 1.3506754
+*   2e632c73 | 2026-10-06 | Merge pull request #10 from parrilo/short-note-29-12-frontmatter
+|\  
+| * 8f0e04fc | 2026-10-06 | Short note (29/12 version): state the exact exponent 1.3501
+| * 8c651c93 | 2026-10-06 | Exact proof of the exponent 13501/10000, and the short note updated to cite it
+| * 05de760d | 2026-10-06 | Short note (29/12 version): author block and acknowledgments
+|/  
+* cc5b0b4b | 2026-10-06 | Certificate structure: exact terminal relations, head anchor, time-ordered transport
+*   4b0afc24 | 2026-10-06 | Merge pull request #9 from parrilo/short-note-29-12-notebook
+|\  
+| * 4cfb0bdf | 2026-10-06 | Short note (29/12 version): verification notebook, updated exponent, hash footnote
+|/  
+* af28c582 | 2026-10-06 | Add fan-structure analysis of the 1.3501 construction
+*   405c9ed6 | 2026-10-06 | Merge pull request #8 from parrilo/codex/acceleration-rate-1-3501
+|\  
+| * 92618854 | 2026-10-06 | Publish numerically certified acceleration rate 1.3501
+* | 2ee5c364 | 2026-10-06 | Add self-contained note on the five-parameter geometric-fan ansatz
+* | dcf7e7a7 | 2026-10-06 | Simple-fan search: no simpler certificate than log2(29/12); two-square and one-square variants
+|/  
+*   9b014ca3 | 2026-10-05 | Merge pull request #7 from parrilo/short-note-29-12
+|\  
+| * 791f54f7 | 2026-10-05 | Add the log2(29/12) version of the short note under short_note/
+|/  
+* f15c6bd2 | 2026-10-05 | Final output of the 19-skeleton common-delay run (best 1.3476491, checker passes)
+* 7a66244e | 2026-10-05 | Geometric-fan ansatz: 5 parameters certify 1.34046 on 37 atoms (87% of the record's gain)
+* 1697d886 | 2026-10-05 | Add infinite-support working notes under short_note/infinite_support
+* f9675f38 | 2026-10-05 | Delays are the mechanism beating silver; common delay rule on skeletons; fix remedy note
+* 4e094ee0 | 2026-10-05 | Small menus: every gain over silver comes from postponing the long final step
+* a907dac2 | 2026-10-04 | Re-check delay claims with certified solves: delays help (ablation costs 0.006), family claims withdrawn
+* 00782c8e | 2026-10-04 | Correct delay-family claims: default-tolerance solves are not certificates
+* 2197df7c | 2026-10-04 | Skeletons plus delays: the record is a few skeleton shapes with postponed final steps
+* a004adc2 | 2026-10-04 | Add delay studies: small zero-bridge delays before the long step are a real structural ingredient
+* dd73f10b | 2026-10-04 | Add a simple log2(29/12) randomized law that beats Silver, with a short exact certificate
+* efc8bbc8 | 2026-10-04 | Add joining-game notes: duality, pricing, column generation, adversary structure
+* 01d666f2 | 2026-10-01 | Add stick-breaking limit-object note, cell/structure studies, and kernel tests
+*   9c8dcd38 | 2026-10-01 | Merge pull request #6 from parrilo/short-note
+|\  
+| * a1294b5c | 2026-10-01 | Add short note: randomized stepsizes beat silver (tex and pdf)
+|/  
+*   d098783e | 2026-10-01 | Merge pull request #5 from parrilo/maximum-iteration-rate-1-3492134138
+|\  
+| * 021c7d30 | 2026-10-01 | Document numerical maximum-iteration rate 1.3492134138 and 37-atom schedule
+|/  
+* 5a16f0a7 | 2026-09-30 | Archive verified transport improvements and support optimality research
+* 5ddc3ccc | 2026-09-30 | Document certificate equation equivalences and provenance
+* 0f3e29c6 | 2026-09-29 | Publish three-question status report and organize research navigation
+*   6b0f25ca | 2026-09-29 | Merge numerical maximum-iteration rate 1.3458562874 into main
+|\  
+| * 0c2159c5 | 2026-09-27 | Document numerical maximum-iteration rate 1.3458562874 and split refinement
+* |   3c0f75e2 | 2026-09-28 | Merge pull request #4 from parrilo/silver-like-rate-log2-17-7
+|\ \  
+| * | e5068937 | 2026-09-28 | Add very clean Silver-like law with exact rate log2(17/7)
+|/ /  
+* | 59f6f1a3 | 2026-09-28 | Add self-contained simple randomized gradient descent proof
+* | a2c4bb01 | 2026-09-28 | Implement local transport references and coupled boundary-state diagnostics
+|/  
+*   93aa55fa | 2026-09-27 | Merge pull request #3 from parrilo/codex/maximum-iteration-rate-1-3452876733
+|\  
+| * 4cb6a538 | 2026-09-27 | Document numerical maximum-iteration rate 1.3452876733 and 19-atom schedule
+|/  
+*   1b80a9ab | 2026-09-26 | Merge pull request #2 from parrilo/codex/maximum-iteration-rate-1-3363317549
+|\  
+| * d4cca60b | 2026-09-26 | Normalize publication CSV line endings
+| * c905913d | 2026-09-26 | Document numerical maximum-iteration rate 1.3363317549 and certificate
+|/  
+*   cfd0a201 | 2026-09-25 | Merge pull request #1 from parrilo/codex/expected-iteration-rate-1-3317779238
+|\  
+| * 9e886411 | 2026-09-25 | Document numerical expected-iteration rate 1.3317779238 and infinite-support conditions
+|/  
+* 3788534f | 2026-09-25 | Publish numerical fixed-budget rate 1.3317739611 and local refinement evidence
+*   e5d09b45 | 2026-09-25 | Merge remote-tracking branch 'origin/main'
+|\  
+| * e81a0331 | 2026-09-24 | Publish numerical rate 1.3314119203 with exponential length probabilities
+* | de871765 | 2026-09-25 | Develop stick-breaking certificate structure and numerical diagnostics
+|/  
+* d609a309 | 2026-09-24 | Add fixed dyadic-silver schedule and self-contained construction notes
+* 169477dc | 2026-09-24 | Add five-parameter schedule family and certificate reduction notes
+* ef6f82bb | 2026-09-24 | Publish numerical rate 1.3310300800 and probability-tail comparisons
+* 4cd8468b | 2026-09-24 | Publish numerical rate 1.3308703674 and lengthening comparison
+* 13b93665 | 2026-09-24 | some Claude explanations
+* 82e3da02 | 2026-09-24 | Clarify proof status up to numerical tolerances in rate report
+* b84f1386 | 2026-09-24 | Document numerical P_finite rate 1.3308530179 and successful splitting history
+* d82ce0a4 | 2026-09-24 | Add recursive silver-spine certificates and exact mean-work analysis
+* 0c5bd669 | 2026-09-24 | Develop stationary-tail certificates and recursive boundary storage
+* 143d56d3 | 2026-09-23 | Document numerical rate 1.3290911069 and repeated splitting
+* 641bc46f | 2026-09-23 | Document numerical rate 1.3255392994 and geometry patterns
+* a536780e | 2026-09-23 | Document numerical local candidate at 1.3199783228
+* 89b3ea65 | 2026-09-23 | Derive policy cofactor duality and explicit local tail recovery
+* be4771aa | 2026-09-23 | Characterize spinal boundary via intrinsic envelopes and response recurrences
+* 6f42329e | 2026-09-23 | Improve spinal rates and derive canonical joint Schur completion
+* 09980dfb | 2026-09-23 | Transfer structured spinal certificates to rate 1.31933648
+* 79bd9c22 | 2026-09-22 | Document numerical rate 1.3193364813 without rejection
+* ab2208f4 | 2026-09-22 | Document and validate one-head spinal certificate reduction
+* 44afa1cf | 2026-09-22 | Derive terminal boundary balance and remove the exceptional terminal numerically
+* 520147c5 | 2026-09-22 | Add proof of rate 4099/3107 without rejection
+* 35ac8efb | 2026-09-22 | Characterize dyadic head matching as a minimum-entry fold
+* 6fc0f47a | 2026-09-22 | Describe dyadic tail with canonical two-phase renewal normal form
+* 208882a0 | 2026-09-22 | Develop canonical infinite-tail families and audit decay-root optimality
+* 646342bc | 2026-09-22 | Record optimized infinite schedules and canonical spinal tail reductions
+* e21ea3d7 | 2026-09-21 | Certify infinite schedules and optimize the singular-head construction
+* 406056f0 | 2026-09-21 | Add recurrent certificates and gap-closing predecessor innovations
+* 5dee898f | 2026-09-21 | Add concise research overview of randomized gradient schedules
+* 1df9ec95 | 2026-09-21 | Record released-gradient searches and geometric ternary tail investigations
+* 7c2794c5 | 2026-09-21 | Add certified higher-order silver deformation and recurrence searches
+* b236b387 | 2026-09-21 | Add certified silver deformations and random-arity research
+* b129e051 | 2026-09-20 | Document spine-work coordinates and mean-cost few-square schedules
+* b933da28 | 2026-09-20 | Branching Random Walk lecture notes, perhaps useful (?)
+* 1c7e235d | 2026-09-20 | more joonsoo stuff
+* 4da626b0 | 2026-09-20 | Add interactive offline stepsize schedule laboratory
+* 820c640f | 2026-09-20 | Derive multi-ternary 2s-square joins and verify improved rates
+* 32551d39 | 2026-09-19 | Joonsoo directory
+* 24d0e2f1 | 2026-09-19 | Simplify one-square ternary boundary using cumulative coordinates
+* b70791f5 | 2026-09-19 | Write self-contained one-square ternary rate proof and PDF
+* 73207d65 | 2026-09-19 | Add multi-outcome silver joins and explicit rank-four family
+* 94014c21 | 2026-09-19 | Document and verify the compressed two-square ternary construction
+* 8f70befa | 2026-09-19 | Parametrize silver-rotation boundary in cumulative-mass coordinates
+* 583f3c2e | 2026-09-19 | Simplify silver-rotation optimization to one scalar boundary
+* 97e4403b | 2026-09-19 | Certify three-square silver rotations and document variable-mass construction
+* 6d917a4d | 2026-09-19 | Document and certify unequal ternary masses and symmetry breaking
+* e03b7dc3 | 2026-09-18 | Prove improved unequal-mass recursion and document certified rates
+* 8cf99152 | 2026-09-18 | Certify ternary bounds and improved four-child root-mass joins
+* 5b683961 | 2026-09-18 | Document canonical one-variance and two-square randomized joins
+* db722056 | 2026-09-18 | Document and certify three reproducible simplified schedule options
+* 4ca9b421 | 2026-09-18 | Adopt r=8 four-child schedule with exact certificate and updated proof notes
+* 5b1c6781 | 2026-09-18 | Simplify above-silver recursion to four children with exact compact certificate
+* 86ded2da | 2026-09-18 | Explain above-silver schedule and distinguish schedule tightness from optimality
+* 4e2a30f7 | 2026-09-18 | Prove above-silver randomized asymptotic rate with exact certificate
+* 7241fe8d | 2026-09-17 | Prove conditional-bridge gains and add guarded asymptotic research tools
+* abc9b115 | 2026-09-17 | Add randomized schedule research notes and exact certificates
+* 5e66f39b | 2026-09-17 | Initial commit
