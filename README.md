@@ -1,4 +1,8 @@
+
 # Lean certificates for randomized gradient descent
+
+This repo contains Lean certificates for the paper ["Quicksilver: The Power and Limits of Random Stepsizes
+for Gradient Descent"](QuicksilverPaper.pdf), by Joonsoo Lee, Henry Shugart, Jason M. Altschuler, and Pablo A. Parrilo.
 
 | Exponent | Theorem | Status |
 |---|---|---|
@@ -17,7 +21,7 @@ compiler) for the finite checks on the data. Python only exports data.
 
 ## The exponent 1.36938
 
-Source: [Jason's certificate of 29 December](../Jason/upper_bound/Dec29_CurrentUB_1.36938/README.md):
+Source: Certificate with
 180 models, 87 labels and a price table. Lean proves the exponent 68469/50000 with some constant
 and nonnegative steps. The constant 5/8 and the condition that every step is at least 1 are not
 formalized.
@@ -34,8 +38,6 @@ formalized.
 | `Tests` | Corrupted multipliers, steps, weights and prices are rejected |
 
 ## The lower bounds
-
-Source: [Jason's lower bound](../Jason/lower_bound/Dec29_CurrentLB_1.497387/README.md).
 
 Proved: for every q > 100000/66783 and all large T there is one convex
 f with 1-Lipschitz gradient, a minimizer x* and a start x₀ with ‖x₀ − x*‖ ≤ 1 such that
@@ -68,8 +70,6 @@ Python and is not part of the proof.
 The main result is 1.36938, which implies this rate. This proof is kept because it is much shorter
 and easier to read: one random schedule with 368 stopping points, joined recursively.
 
-Law and argument: [Jason's joining note](../Jason/Dec13_StrongerUB_1.3667/details/joining.md) and
-its [368-stop law](../Jason/Dec13_StrongerUB_1.3667/details/law.json).
 
 | File | Content |
 |---|---|
